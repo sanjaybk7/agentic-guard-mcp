@@ -1,0 +1,35 @@
+{
+  "name": "agentic-guard-mcp",
+  "version": "0.0.1",
+  "description": "Static security analysis for MCP servers and AI-agent workspace configurations. Taint-graph based detection of tool-description injection, capability overreach, and exfiltration paths.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "prompt-injection",
+    "static-analysis",
+    "taint-analysis",
+    "ai-agents",
+    "llm-security"
+  ],
+  "homepage": "https://github.com/sanjaybk7/agentic-guard-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanjaybk7/agentic-guard-mcp.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Sanjay Krishnegowda",
+  "bin": {
+    "agentic-guard-mcp": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node bin/cli.js --version"
+  }
+}
